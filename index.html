@@ -760,7 +760,7 @@
     border-top: 1px solid transparent;
   }
   .exp-panel.open .exp-panel-body {
-    max-height: 600px;
+    max-height: 900px;
     border-top-color: var(--border);
   }
   .exp-panel-inner { padding: 2rem; }
@@ -953,7 +953,7 @@
     <li><a href="#industries">Industries</a></li>
     <li><a href="#clients">Clients</a></li>
     <li><a href="#team">Team</a></li>
-    <li><a href="#testimonials">Clients</a></li>
+    <li><a href="#testimonials">Outcomes</a></li>
     <li><a href="#compare">vs Big 5</a></li>
     <li><a href="#blog">Blog</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -1034,6 +1034,9 @@
     <span class="ticker-item">GDPR Compliance</span>
     <span class="ticker-item">Red Team Operations</span>
     <span class="ticker-item">OT / ICS Security</span>
+    <span class="ticker-item">HashiCorp Vault</span>
+    <span class="ticker-item">Post-Quantum Cryptography</span>
+    <span class="ticker-item">Cloudflare Security</span>
     <span class="ticker-item">Penetration Testing</span>
     <span class="ticker-item">Zero Trust Architecture</span>
     <span class="ticker-item">Incident Response</span>
@@ -1044,6 +1047,9 @@
     <span class="ticker-item">GDPR Compliance</span>
     <span class="ticker-item">Red Team Operations</span>
     <span class="ticker-item">OT / ICS Security</span>
+    <span class="ticker-item">HashiCorp Vault</span>
+    <span class="ticker-item">Post-Quantum Cryptography</span>
+    <span class="ticker-item">Cloudflare Security</span>
   </div>
 </div>
 
@@ -1215,6 +1221,24 @@
       <div class="service-icon">🔬</div>
       <h3>Threat Intelligence</h3>
       <p>Operationalise threat feeds, dark web monitoring, and adversary TTPs to proactively defend against targeted attacks on your sector.</p>
+    </div>
+    <div class="service-card" style="grid-column: 1 / -1;">
+      <span class="service-num">07</span>
+      <div class="service-icon">🔐</div>
+      <h3>HashiCorp Vault Deployment &amp; Secrets Management</h3>
+      <p>End-to-end design and delivery of HashiCorp Vault Enterprise for large, regulated organisations — resilient multi-region clusters with DR, HSM-backed auto-unseal (including Thales Luna), PKI and certificate lifecycle automation, identity-based access, dynamic secrets and Terraform-driven configuration. We act as your Vault technical authority, from architecture and governance through to managed operations.</p>
+    </div>
+    <div class="service-card" style="grid-column: 1 / -1;">
+      <span class="service-num">08</span>
+      <div class="service-icon">⚛️</div>
+      <h3>Cryptography &amp; Post-Quantum Readiness</h3>
+      <p>Prepare your organisation for the quantum threat. We build your cryptographic inventory, prioritise systems by data lifetime and risk, and plan and deliver migration to the NIST post-quantum standards (ML-KEM, ML-DSA, SLH-DSA) — aligned to the NCSC 2028 / 2031 / 2035 milestones, with crypto-agile PKI, HSM and key-management architecture so the next change is easy.</p>
+    </div>
+    <div class="service-card" style="grid-column: 1 / -1;">
+      <span class="service-num">09</span>
+      <div class="service-icon">🌐</div>
+      <h3>Cloudflare Security Services</h3>
+      <p>Design, deployment and tuning of Cloudflare's connectivity cloud to protect your websites, APIs and workforce — WAF and DDoS protection, bot management, API security, Zero Trust access to replace legacy VPNs, secure web gateway, DNS and email security — with infrastructure-as-code, SIEM integration and ongoing managed tuning.</p>
     </div>
   </div>
 </section>
@@ -1603,45 +1627,28 @@
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
+<!-- SELECTED ENGAGEMENTS (anonymised) -->
 <section id="testimonials">
   <div style="text-align: center; margin-bottom: 0;">
     <div class="section-label">Client Outcomes</div>
-    <h2 class="section-title">What Our Clients Say</h2>
+    <h2 class="section-title">Selected Engagements</h2>
+    <p class="section-desc" style="margin: 0.75rem auto 0; text-align:center;">Client names are withheld to protect confidentiality.</p>
   </div>
   <div class="testimonials-grid">
     <div class="testi-card">
-      <div class="testi-quote">"</div>
-      <p class="testi-text">NirvanCyber's red team uncovered critical vulnerabilities our previous vendor had missed for two years. Their work has fundamentally changed how we approach security investment.</p>
-      <div class="testi-author">
-        <div class="testi-avatar">RK</div>
-        <div>
-          <div class="testi-name">Rachel Kowalski</div>
-          <div class="testi-company">CISO // Meridian Bank</div>
-        </div>
-      </div>
+      <div class="testi-quote">01</div>
+      <div class="testi-company" style="margin-bottom:0.75rem;">UK BANK // RED TEAM</div>
+      <p class="testi-text">Our red team uncovered critical vulnerabilities that had gone undetected for two years, reshaping how the bank prioritises its security investment.</p>
     </div>
     <div class="testi-card">
-      <div class="testi-quote">"</div>
-      <p class="testi-text">Following a ransomware incident, they had us recovered and hardened within 72 hours. The post-incident roadmap they delivered has been invaluable to our board.</p>
-      <div class="testi-author">
-        <div class="testi-avatar">DT</div>
-        <div>
-          <div class="testi-name">David Thornton</div>
-          <div class="testi-company">CTO // NovaMed Healthcare</div>
-        </div>
-      </div>
+      <div class="testi-quote">02</div>
+      <div class="testi-company" style="margin-bottom:0.75rem;">HEALTHCARE PROVIDER // INCIDENT RESPONSE</div>
+      <p class="testi-text">After a ransomware incident, systems were recovered and hardened within 72 hours, followed by a post-incident roadmap presented to the board.</p>
     </div>
     <div class="testi-card">
-      <div class="testi-quote">"</div>
-      <p class="testi-text">They didn't just advise — they worked alongside our team, transferred knowledge, and left us genuinely more capable. That's rare in this industry.</p>
-      <div class="testi-author">
-        <div class="testi-avatar">AM</div>
-        <div>
-          <div class="testi-name">Aisha Mohammed</div>
-          <div class="testi-company">Head of IT // Clearwater Energy</div>
-        </div>
-      </div>
+      <div class="testi-quote">03</div>
+      <div class="testi-company" style="margin-bottom:0.75rem;">ENERGY COMPANY // SECURITY UPLIFT</div>
+      <p class="testi-text">We worked alongside the in-house IT team, transferring knowledge so they could run and improve their security controls independently.</p>
     </div>
   </div>
 </section>
@@ -1662,6 +1669,9 @@
       <div class="exp-nav-item" onclick="scrollToPanel('panel-devsec')">DevSecOps &amp; AppSec</div>
       <div class="exp-nav-item" onclick="scrollToPanel('panel-ot')">OT / ICS / IoT Security</div>
       <div class="exp-nav-item" onclick="scrollToPanel('panel-dfir')">DFIR &amp; Forensics</div>
+      <div class="exp-nav-item" onclick="scrollToPanel('panel-vault')">HashiCorp Vault Services</div>
+      <div class="exp-nav-item" onclick="scrollToPanel('panel-pqc')">Post-Quantum Cryptography</div>
+      <div class="exp-nav-item" onclick="scrollToPanel('panel-cloudflare')">Cloudflare Security</div>
     </div>
     <div class="exp-panels">
 
@@ -1923,6 +1933,145 @@
               <span class="exp-firm-badge">IBM X-Force IRIS</span>
               <span class="exp-firm-badge">CrowdStrike Services</span>
               <span class="exp-firm-badge us">NirvanCyber ✓ 4hr SLA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 7 -->
+      <div class="exp-panel" id="panel-vault">
+        <div class="exp-panel-header" onclick="togglePanel(this)">
+          <div class="exp-panel-title-row">
+            <span class="exp-panel-icon">🔐</span>
+            <div>
+              <div class="exp-panel-title">HashiCorp Vault Enterprise Services</div>
+              <div class="exp-panel-sub">Secrets management, PKI and encryption at enterprise scale</div>
+            </div>
+          </div>
+          <span class="exp-panel-arrow">▲</span>
+        </div>
+        <div class="exp-panel-body">
+          <div class="exp-panel-inner">
+            <p style="font-size:0.85rem; color:#9ca3af; margin-bottom:1.5rem; line-height:1.75;">We design, deploy and run HashiCorp Vault Enterprise as the single, governed platform for secrets, certificates and encryption keys — built for the availability, audit and compliance demands of major organisations in financial services, government and critical infrastructure.</p>
+            <div class="exp-capabilities">
+              <div class="exp-cap">
+                <h5>Vault Architecture &amp; Deployment</h5>
+                <p>Multi-region Vault Enterprise clusters on Integrated Storage, with performance and DR replication, namespaces and tested failover.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>HSM Integration</h5>
+                <p>Auto-unseal, seal wrap and managed keys using Thales Luna and other PKCS#11 HSMs, or cloud KMS.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>PKI &amp; Certificate Lifecycle</h5>
+                <p>Offline root and Vault intermediate CAs, ACME and cert-manager automation, short-lived certificates and certificate migration.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>Identity, Access &amp; Governance</h5>
+                <p>OIDC, Kubernetes, cloud and CI/CD authentication, least-privilege and Sentinel policies, delegated administration and audit to SIEM.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>Application Integration</h5>
+                <p>Vault Secrets Operator, Vault Agent, dynamic database and cloud credentials, and Transit encryption as a service.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>Terraform &amp; Managed Operations</h5>
+                <p>Infrastructure-as-Code standards, policy as code, upgrades, monitoring, DR testing and runbooks for 24/7 operations.</p>
+              </div>
+            </div>
+            <div class="exp-firms-row">
+              <span class="exp-firms-label">Covers:</span>
+              <span class="exp-firm-badge">Vault Enterprise</span>
+              <span class="exp-firm-badge">Terraform</span>
+              <span class="exp-firm-badge">Thales Luna HSM</span>
+              <span class="exp-firm-badge us">NirvanCyber ✓ Vault Technical Authority</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 8 -->
+      <div class="exp-panel" id="panel-pqc">
+        <div class="exp-panel-header" onclick="togglePanel(this)">
+          <div class="exp-panel-title-row">
+            <span class="exp-panel-icon">⚛️</span>
+            <div>
+              <div class="exp-panel-title">Cryptography &amp; Post-Quantum Migration</div>
+              <div class="exp-panel-sub">Quantum-safe encryption, PKI and key management</div>
+            </div>
+          </div>
+          <span class="exp-panel-arrow">▲</span>
+        </div>
+        <div class="exp-panel-body">
+          <div class="exp-panel-inner">
+            <p style="font-size:0.85rem; color:#9ca3af; margin-bottom:1.5rem; line-height:1.75;">Data encrypted today can be captured now and decrypted once quantum computers mature. We help organisations find where they depend on RSA and elliptic-curve cryptography, decide what to protect first, and move to post-quantum algorithms without disrupting the business — following the NCSC's migration timelines.</p>
+            <div class="exp-capabilities">
+              <div class="exp-cap">
+                <h5>Cryptographic Discovery</h5>
+                <p>Inventory of algorithms, keys, certificates and protocols across applications, networks, OT and suppliers, captured as a cryptographic bill of materials.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>Quantum Risk Assessment</h5>
+                <p>Systems ranked by data lifetime, exposure to "harvest now, decrypt later" and business impact, giving a prioritised migration plan.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>PQC Migration Delivery</h5>
+                <p>Hybrid and post-quantum TLS, VPN and SSH, ML-KEM key exchange, ML-DSA and SLH-DSA signatures, tested for performance and compatibility.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>Crypto-Agile PKI &amp; Key Management</h5>
+                <p>PKI, HSM and HashiCorp Vault architecture that centralises cryptography, so algorithms can be changed by policy rather than by rewriting applications.</p>
+              </div>
+            </div>
+            <div class="exp-firms-row">
+              <span class="exp-firms-label">Aligned to:</span>
+              <span class="exp-firm-badge">NIST FIPS 203 / 204 / 205</span>
+              <span class="exp-firm-badge">NCSC PQC timelines</span>
+              <span class="exp-firm-badge us">NirvanCyber ✓ Quantum-Safe Roadmaps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 9 -->
+      <div class="exp-panel" id="panel-cloudflare">
+        <div class="exp-panel-header" onclick="togglePanel(this)">
+          <div class="exp-panel-title-row">
+            <span class="exp-panel-icon">🌐</span>
+            <div>
+              <div class="exp-panel-title">Cloudflare Security Services</div>
+              <div class="exp-panel-sub">Application protection, Zero Trust and network security at the edge</div>
+            </div>
+          </div>
+          <span class="exp-panel-arrow">▲</span>
+        </div>
+        <div class="exp-panel-body">
+          <div class="exp-panel-inner">
+            <p style="font-size:0.85rem; color:#9ca3af; margin-bottom:1.5rem; line-height:1.75;">We help organisations get full value from Cloudflare — designing the architecture, migrating safely, and tuning protection so it stops attacks without blocking real customers. Every configuration is delivered as code and integrated with your monitoring and incident response.</p>
+            <div class="exp-capabilities">
+              <div class="exp-cap">
+                <h5>Application &amp; API Protection</h5>
+                <p>WAF rule design and tuning, DDoS protection, rate limiting, bot management, Turnstile and API Shield for websites and APIs.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>Zero Trust &amp; SASE</h5>
+                <p>Cloudflare Access, Gateway and Tunnel to replace legacy VPNs, with identity-aware access, device posture checks and secure web filtering.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>DNS, CDN &amp; Email Security</h5>
+                <p>Secure DNS and DNSSEC, performance and caching, TLS and certificate management, and email security against phishing and BEC.</p>
+              </div>
+              <div class="exp-cap">
+                <h5>Automation &amp; Operations</h5>
+                <p>Terraform-managed configuration, logs streamed to your SIEM, alerting, attack playbooks and ongoing managed tuning.</p>
+              </div>
+            </div>
+            <div class="exp-firms-row">
+              <span class="exp-firms-label">Covers:</span>
+              <span class="exp-firm-badge">Cloudflare WAF &amp; DDoS</span>
+              <span class="exp-firm-badge">Cloudflare Zero Trust</span>
+              <span class="exp-firm-badge">Terraform</span>
+              <span class="exp-firm-badge us">NirvanCyber ✓ Edge Security Experts</span>
             </div>
           </div>
         </div>
@@ -2214,6 +2363,9 @@
               <option value="threat-intelligence">Threat Intelligence</option>
               <option value="ot-ics">OT / ICS Security</option>
               <option value="dfir">DFIR &amp; Forensics</option>
+              <option value="hashicorp-vault">HashiCorp Vault Services</option>
+              <option value="post-quantum">Post-Quantum Cryptography</option>
+              <option value="cloudflare">Cloudflare Security Services</option>
               <option value="ciso-advisory">CISO Advisory</option>
               <option value="other">Other / Not Sure</option>
             </select>
@@ -2280,6 +2432,73 @@
     </div>
     <p class="section-desc">Expert perspectives on the evolving cybersecurity landscape from Nitin Wadekar and the NirvanCyber team.</p>
   </div>
+
+  <!-- POST-QUANTUM ARTICLE -->
+  <article id="pqc-article" style="background:var(--card); border:1px solid var(--border-bright); border-radius:8px; padding:2.5rem; margin-bottom:1.5rem;">
+    <div style="display:flex; gap:0.75rem; margin-bottom:1.25rem; flex-wrap:wrap;">
+      <span style="font-family:var(--mono); font-size:0.65rem; color:var(--accent); background:var(--accent-dim); border:1px solid var(--border-bright); padding:3px 10px; border-radius:3px; letter-spacing:0.06em;">LATEST</span>
+      <span style="font-family:var(--mono); font-size:0.65rem; color:var(--muted); letter-spacing:0.06em;">POST-QUANTUM CRYPTOGRAPHY</span>
+      <span style="font-family:var(--mono); font-size:0.65rem; color:var(--muted); letter-spacing:0.06em;">8 MIN READ</span>
+    </div>
+    <h3 style="font-family:var(--display); font-size:1.6rem; font-weight:800; letter-spacing:-0.02em; line-height:1.2; margin-bottom:1rem; max-width:40ch;">Harvest Now, Decrypt Later: Why Your Cryptography Must Go Post-Quantum — and How to Start</h3>
+    <p style="font-size:0.95rem; color:#d1d5db; line-height:1.8; max-width:75ch;">Almost every secure connection, signed document and digital certificate in your organisation relies on public-key cryptography such as RSA and elliptic-curve algorithms. A sufficiently powerful quantum computer will break them. That machine does not exist yet — but the data it will decrypt is being collected today, and the migration to replace these algorithms will take most organisations the best part of a decade. The time to start is now.</p>
+
+    <details style="margin-top:1.5rem;">
+      <summary style="cursor:pointer; font-family:var(--mono); font-size:0.75rem; color:var(--accent); letter-spacing:0.06em; list-style:none;">READ THE FULL ARTICLE →</summary>
+      <div style="font-size:0.9rem; color:#9ca3af; line-height:1.85; max-width:75ch; margin-top:1.5rem;">
+
+        <h4 style="font-family:var(--display); font-size:1.1rem; color:var(--white); margin:1.5rem 0 0.6rem;">What exactly is the quantum threat?</h4>
+        <p>Today's public-key cryptography rests on mathematical problems that are practically impossible for classical computers: factoring very large numbers (RSA) and the discrete logarithm problem (Diffie-Hellman and elliptic-curve schemes such as ECDH and ECDSA). In 1994 Peter Shor showed that a large, error-corrected quantum computer could solve both efficiently. When such a "cryptographically relevant quantum computer" arrives, the key exchange that protects TLS, VPNs and SSH, and the digital signatures behind certificates, code signing and identity tokens, stop being secure.</p>
+        <p style="margin-top:0.9rem;">Symmetric encryption and hashing are in a much better position. Grover's algorithm weakens them, but AES-256 and SHA-256 or stronger remain appropriate. The urgent work is in public-key cryptography — which is exactly where most of the complexity in your estate sits.</p>
+
+        <h4 style="font-family:var(--display); font-size:1.1rem; color:var(--white); margin:1.5rem 0 0.6rem;">Why act before the quantum computer exists?</h4>
+        <p><strong style="color:var(--white);">Harvest now, decrypt later.</strong> An adversary can record encrypted traffic or steal encrypted archives today and simply wait. Anything that must stay confidential for ten years or more — health records, legal and financial data, intellectual property, government and defence information — is already at risk.</p>
+        <p style="margin-top:0.9rem;"><strong style="color:var(--white);">Migration takes years.</strong> Cryptography is embedded in applications, libraries, network appliances, HSMs, smart cards, IoT and OT devices, and in every supplier you depend on. Many organisations do not even know where all of it is. A useful rule of thumb: if the years your data must stay secret plus the years your migration will take exceed the years until a quantum computer arrives, you are already late.</p>
+        <p style="margin-top:0.9rem;"><strong style="color:var(--white);">Trust anchors last a long time.</strong> Root certificates, firmware-signing keys and devices in the field can live for 10–20 years. If they cannot be upgraded later, they need quantum-safe foundations now.</p>
+
+        <h4 style="font-family:var(--display); font-size:1.1rem; color:var(--white); margin:1.5rem 0 0.6rem;">The standards are ready</h4>
+        <p>In August 2024 NIST published the first three post-quantum standards: <strong style="color:var(--white);">FIPS 203 (ML-KEM)</strong> for key establishment, and <strong style="color:var(--white);">FIPS 204 (ML-DSA)</strong> and <strong style="color:var(--white);">FIPS 205 (SLH-DSA)</strong> for digital signatures. A further signature standard based on FALCON (FN-DSA, FIPS 206) is in development, and in March 2025 NIST selected HQC as a back-up key-establishment algorithm. Hybrid key exchange, which combines a classical algorithm with ML-KEM, is already used by major browsers and content-delivery networks. Waiting for the standards is no longer a reason to delay.</p>
+
+        <h4 style="font-family:var(--display); font-size:1.1rem; color:var(--white); margin:1.5rem 0 0.6rem;">The UK timeline: 2028, 2031, 2035</h4>
+        <p>In March 2025 the National Cyber Security Centre set out target dates for UK organisations:</p>
+        <ul style="margin:0.75rem 0 0 1.25rem; display:flex; flex-direction:column; gap:0.4rem;">
+          <li><strong style="color:var(--white);">By 2028</strong> — complete discovery, define your migration goals and build an initial plan covering your whole estate.</li>
+          <li><strong style="color:var(--white);">By 2031</strong> — carry out your highest-priority migrations and refine the plan.</li>
+          <li><strong style="color:var(--white);">By 2035</strong> — complete migration to post-quantum cryptography across all systems, services and products.</li>
+        </ul>
+        <p style="margin-top:0.9rem;">Regulators, auditors and customers will increasingly ask where you stand against these dates. 2028 is only a little over a year away.</p>
+
+        <h4 style="font-family:var(--display); font-size:1.1rem; color:var(--white); margin:1.5rem 0 0.6rem;">What needs to change?</h4>
+        <p>More than most teams expect: TLS on websites and APIs, VPN and IPsec, SSH, internal PKI and certificates, code and firmware signing, HSMs and key-management systems, secrets platforms, identity tokens (SAML, OIDC and JWT signatures), payment systems, email security, and the long-lived devices in operational technology. Post-quantum keys and signatures are also larger, so protocols, certificates, hardware and bandwidth limits all need testing.</p>
+
+        <h4 style="font-family:var(--display); font-size:1.1rem; color:var(--white); margin:1.5rem 0 0.6rem;">Six practical steps to start now</h4>
+        <ol style="margin:0.75rem 0 0 1.25rem; display:flex; flex-direction:column; gap:0.5rem;">
+          <li><strong style="color:var(--white);">Build a cryptographic inventory.</strong> Find every algorithm, key, certificate and protocol in use, including in suppliers' products, and record it as a cryptographic bill of materials.</li>
+          <li><strong style="color:var(--white);">Prioritise by data lifetime and exposure.</strong> Start with long-lived sensitive data, internet-facing key exchange and long-lived trust anchors.</li>
+          <li><strong style="color:var(--white);">Design for crypto-agility.</strong> Centralise cryptography in PKI, HSMs and platforms such as HashiCorp Vault, so algorithms change by configuration and policy, not by rewriting applications.</li>
+          <li><strong style="color:var(--white);">Adopt hybrid modes first.</strong> Combining classical and post-quantum algorithms gives protection against harvesting now while keeping compatibility.</li>
+          <li><strong style="color:var(--white);">Engage your suppliers.</strong> Ask every vendor for their post-quantum roadmap, and build quantum-safe requirements into procurement and contracts.</li>
+          <li><strong style="color:var(--white);">Govern it as a programme.</strong> Give it a board-level owner, a budget and milestones mapped to 2028, 2031 and 2035.</li>
+        </ol>
+
+        <h4 style="font-family:var(--display); font-size:1.1rem; color:var(--white); margin:1.5rem 0 0.6rem;">How NirvanCyber helps</h4>
+        <p>We run cryptographic discovery and quantum risk assessments, produce migration roadmaps aligned to the NCSC timelines, and deliver the change itself: hybrid and post-quantum TLS and VPN, crypto-agile PKI, HSM integration and HashiCorp Vault-based key management. If you would like to know where your organisation stands, <a href="#contact" style="color:var(--accent); text-decoration:none;">talk to us</a> about a post-quantum readiness assessment.</p>
+
+        <p style="margin-top:1.5rem; font-size:0.75rem; font-family:var(--mono); color:var(--muted);">Sources: <a href="https://www.ncsc.gov.uk/guidance/pqc-migration-timelines" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:none;">NCSC — Timelines for migration to post-quantum cryptography</a> · <a href="https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:none;">NIST — Post-Quantum Cryptography Standardization</a></p>
+      </div>
+    </details>
+
+    <div style="margin-top:2rem; padding-top:1.5rem; border-top:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;">
+      <div style="display:flex; align-items:center; gap:0.75rem;">
+        <div style="width:34px; height:34px; border-radius:50%; background:var(--accent-dim); border:1px solid var(--border-bright); display:flex; align-items:center; justify-content:center; font-family:var(--mono); font-size:0.7rem; color:var(--accent); font-weight:700;">NW</div>
+        <div>
+          <div style="font-size:0.8rem; font-weight:600;">Nitin Wadekar</div>
+          <div style="font-size:0.72rem; color:var(--muted); font-family:var(--mono);">Director, NirvanCyber · Dec 2026</div>
+        </div>
+      </div>
+      <a href="mailto:hello@nirvancyber.com?subject=Post-Quantum Readiness Assessment" style="font-family:var(--mono); font-size:0.72rem; color:var(--accent); text-decoration:none; letter-spacing:0.06em;">BOOK A PQC ASSESSMENT →</a>
+    </div>
+  </article>
 
   <div style="display:grid; grid-template-columns: 2fr 1fr 1fr; gap:1.5rem;">
 
@@ -2432,6 +2651,9 @@
         <li><a href="#services">Incident Response</a></li>
         <li><a href="#services">Cloud Security</a></li>
         <li><a href="#services">Compliance & GRC</a></li>
+        <li><a href="#expanded-services">HashiCorp Vault Services</a></li>
+        <li><a href="#pqc-article">Post-Quantum Cryptography</a></li>
+        <li><a href="#panel-cloudflare">Cloudflare Security</a></li>
       </ul>
     </div>
     <div class="footer-col">
